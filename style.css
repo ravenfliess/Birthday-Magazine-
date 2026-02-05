@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+
+  /* Dramatic gradient background */
+  background: radial-gradient(circle at center,
+    #3b1f2b 0%,
+    #1a0f18 40%,
+    #0a060a 100%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Soft spotlight glow behind the book */
+body::before {
+  content: "";
+  position: fixed;
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(circle,
+    rgba(255, 120, 150, 0.25),
+    transparent 70%);
+  filter: blur(80px);
+  z-index: -1;
+}
+
+/* Book styling */
+#book {
+  width: 95vw;
+  height: 92vh;
+
+  box-shadow:
+    0 40px 120px rgba(0,0,0,0.9),
+    inset 0 0 40px rgba(255,255,255,0.05);
+
+  border-radius: 12px;
+}
