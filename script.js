@@ -24,7 +24,7 @@ const pages = [
   "06.png",
   "07.png",
   "08.png",
-  "09png",
+  "09.png",
   "10.png",
   "11.png",
   "12.png",
@@ -88,3 +88,4 @@ function createHeartParticle() {
 
 // Balanced density (not too much)
 setInterval(createHeartParticle, 220);
+
